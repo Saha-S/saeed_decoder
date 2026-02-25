@@ -30,3 +30,10 @@ Expected output:
 - Architecture rules: `ARCHITECTURE.md`
 - Feature mapping: `FEATURES.md`
 - Testing strategy: `TESTING.md`
+
+## Attention
+-These files are not imprtant and necessary:
+ - `learning/` personal learning materials
+ - `review/` reviewer-facing documentation
+ - `docs/` internal cheat sheet and flowchart notes
+ - `examples/` minimal usage example
